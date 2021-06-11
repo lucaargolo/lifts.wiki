@@ -6,7 +6,7 @@
  - [How to build a lift](#how-to-build-a-lift)
 
 ### Lifts
-Lifts are machines that can transform blocks in front of it in a platform that can move entities vertically. They can be controlled used redstone, lift buttons, and screens.
+Lifts are machines that can transform blocks in front of it into a platform that can move entities vertically. They can be controlled using redstone, lift buttons, and screens.
 
 Name | Speed | Range | Input | Consumption/Block | Capacity
 ---:|:---:|:---:|:---:|:---:|:---:|
