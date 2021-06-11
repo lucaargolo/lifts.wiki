@@ -10,12 +10,12 @@ Lifts are machines that can transform blocks in front of it into a platform that
 
 Name | Speed | Range | Input | Consumption/Block | Capacity
 ---:|:---:|:---:|:---:|:---:|:---:|
-Stirling Lift | 1x | 16 | Burnable Fuel | 100 fuel ticks | 32 kE
+Stirling Lift | 1x | 16 | Burnable Fuel | 100 fuel ticks | 32k fuel ticks
 Electric Lift MK1 | 1.2x | 32 | 32 E/t | 100 E | 32 kE
 Electric Lift MK2 | 1.4x | 64 |  128 E/t | 100 E | 64 kE
 Electric Lift MK3 | 1.6x | 128 | 512 E/t | 100 E | 128 kE
-Electric Lift MK4 | 1.8x | 128 | 2048 E/t | 100 E | 256,000 kE
-Electric Lift MK5 | 2x | 256 | 8192 E/t | 100 E | 512,000 kE
+Electric Lift MK4 | 1.8x | 128 | 2048 E/t | 100 E | 256 kE
+Electric Lift MK5 | 2x | 256 | 8192 E/t | 100 E | 512 kE
 
 ### Utilities
 Name | Note
@@ -38,8 +38,8 @@ Lift Detector | Emits a Redstone signal when a linked lift has its platform
 	- Electric lifts are powered by external mods. Compatible mods include: [Tech Reborn](https://www.curseforge.com/minecraft/mc-mods/techreborn), [Industrial Revolution](https://www.curseforge.com/minecraft/mc-mods/industrial-revolution), [Modern Industrialisation](https://modrinth.com/mod/modern-industrialization) and [Extra Generators](https://modrinth.com/mod/extra-generators)
 - Move the platform by applying a redstone signal to the lift at the desired location. 
 	- Mind the range limit of the lifts, and ensure they have enough power: 
-		- Stirling Lifts use 100 fuel ticks per block
-		- Electric lifts use 100 E per block
+		- Stirling Lifts use 100 fuel ticks per block traveled
+		- Electric lifts use 100 E per block traveled
 - The lifts can also be controlled using a `Lift Button` or `Screen`
 	-  To link a `Lift Button` or `Screen` to a lift, shift-right-click a lift with a `Linking Tool` and right-click the button/screen
 - Screens need energy to operate—using external mods, power them directly or link them to a powered `Screen Charger` (with a `Linking Tool`).
